@@ -1,0 +1,14 @@
+# Rapports générés
+etat_*.txt
+*.log
+rapports/
+
+# Fichiers temporaires et éditeurs
+*~
+*.swp
+.DS_Store
+
+# Fichiers sensibles
+.env
+*.key
+id_*
